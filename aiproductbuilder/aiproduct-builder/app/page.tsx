@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/navbar"
+import { ScrollToTop } from "@/components/scroll-to-top"
 import { HeroSection } from "@/components/hero-section"
 import { PainPointsSection } from "@/components/pain-points-section"
 import { TransformationSection } from "@/components/transformation-section"
@@ -17,6 +18,7 @@ import { Footer } from "@/components/footer"
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#0a0a0a]">
+      <ScrollToTop />
       <Navbar />
       <HeroSection />
       <PainPointsSection />

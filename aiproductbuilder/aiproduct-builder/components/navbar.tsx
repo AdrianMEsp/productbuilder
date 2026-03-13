@@ -20,8 +20,8 @@ export function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "glass border-b border-[#27272a]/50"
-          : "bg-transparent"
+          ? "bg-[#0a0a0a]/95 backdrop-blur-sm"
+          : "bg-[#0a0a0a]"
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -60,7 +60,7 @@ export function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass border-t border-[#27272a]/50"
+            className="md:hidden bg-[#0a0a0a]"
           >
             <div className="px-4 py-4 flex flex-col gap-3">
               <div className="flex flex-col gap-0.5">
